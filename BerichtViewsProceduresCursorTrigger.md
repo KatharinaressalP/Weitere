@@ -1,2 +1,2 @@
 # Arbeitsbericht
-## Views / Procedures / Cursor / Trigger
+## Views / Procedures / Cursor / Triggera
