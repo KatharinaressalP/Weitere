@@ -1,0 +1,13 @@
+DELIMITER $$
+CREATE PROCEDURE GetEmployeesByDepartmentAndCountry(
+	IN department_name VARCHAR(255), 
+    country_name VARCHAR(255))
+    BEGIN 
+    SELECT e.first_name, e.last_name, c.country_name 
+		FROM employees e, departments d, locations l, countries c 
+        WHERE e.department_id = d.department_id and d.location_id = l.location_id and l.country_id = c.country_id
+			and c.country_name = country_name;
+    END $$
+DELIMITER ;
+
+CALL GetEmployeesByDepartmentAndCountry('Administration', 'Canada');
