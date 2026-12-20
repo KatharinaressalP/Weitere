@@ -27,9 +27,12 @@ Quellen:
 * [MySQL Dokumentation](https://dev.mysql.com/)
 
 <details>
+
 <summary><h1>Views & Stored Procedures</h1></summary>
 
+
 <details>
+
 <summary><h2>Stored Procedures</h2></summary>
 
 ### GetEmployeesByDepartmentAndCountry:  
@@ -73,6 +76,8 @@ Parameter: region_name: IN, country_name: IN
 </details>
 
 <details>
+
+
 <summary><h2>Views</h2></summary>
 
 ### EmployeeDetails:  
@@ -110,6 +115,7 @@ Zeigt das höchste und niedrigste Gehalt für jeden Jobtitel an.
 </details>
 
 <details>
+
 <summary><h1>Stored Procedures & Cursor</h1></summary>
 
 ### Erstellen Sie eine Stored Procedure mit einem inout-Parameter email_list, die mittels Cursor die Email-Adressen aller Employees mit ; getrennt in email_list speichert. 
@@ -125,6 +131,7 @@ Zeigt das höchste und niedrigste Gehalt für jeden Jobtitel an.
 </details>
 
 <details>
+
 <summary><h1>Trigger</h1></summary>
 
 ### 1. Salary_Update 
@@ -195,6 +202,7 @@ Testen:
 </details>
 
 <details>
+
 <summary><h1>Erkenntnisse & Fazit</h1></summary>
 
 Mit Views und Prozedures kann man sich viel zeit bei Abfragen sparen. Cursor sind praktisch weil sie die Ergebnisse Zeile für Zeile durchgeben. Trigger speichern die Änderungen automatisch was wiederum Arbeit sparrt.
