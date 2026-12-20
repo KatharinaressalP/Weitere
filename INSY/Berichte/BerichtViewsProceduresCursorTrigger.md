@@ -87,12 +87,63 @@ Zeigt das höchste und niedrigste Gehalt für jeden Jobtitel an.
 ### 1. Salary_Update 
 a. Ergänzen Sie das ER-Modell um die Tabelle Salary_Update mit folgenden 
 Attributen: <br>
-    o Salary_Update_ID (PK, Auto increment) <br>
-    o Employee_ID <br>
-    o Timestamp  <br>
-    o old_salary <br>
-    o new_salary <br>
-    o FK on Employee_ID <br>
+   > o Salary_Update_ID (PK, Auto increment) <br>
+   > o Employee_ID <br>
+   > o Timestamp  <br>
+   > o old_salary <br>
+   > o new_salary <br>
+   > o FK on Employee_ID <br>
+
+![alt text](image-16.png)
+---
 b. Erzeugen Sie einen After-Update Row-Level Trigger, der bei Veränderung des 
 Mitarbeitergehalts einen Eintrag in der Tabelle Salary_Update erzeugt. 
+<br>
+
+![alt text](image-17.png)
+---
 c. Prüfe den Trigger auf Korrektheit.
+<br>
+
+![alt text](image-18.png)
+---
+### 2. Department_Change 
+a. Ergänzen Sie das ER-Modell um die Tabelle Department_Change mit folgenden 
+Attributen: <br>
+> o Department_Change_ID (PK, Auto increment) <br>
+> o Employee_ID <br>
+> o Timestamp <br>
+> o Old_Department_ID <br>
+> o New_Department_ID <br>
+
+![alt text](image-19.png)
+---
+b. Erzeugen Sie einen After-Update Row-Level Trigger, der bei Veränderung der 
+Abteilung eines Mitarbeiters einen Eintrag in der Tabelle Department_Change 
+erzeugt. 
+<br>
+
+![alt text](image-20.png)
+---
+c. Prüfe den Trigger auf Korrektheit.
+<br>
+
+![alt text](image-21.png)
+### 3. Fire 
+a. Ergänzen Sie das ER-Modell um die Tabelle Fired_Employees 
+Die Tabelle hat alle Attribute der Tabelle Employees und ein zusätzliches Attribut 
+fire_date 
+<br>
+
+![alt text](image-22.png)
+---
+b. Erzeugen Sie einen After-Delete Row-Level Trigger, der gelöschte Mitarbeiter in 
+die Tabelle Fired_Employees kopiert.
+<br>
+
+![alt text](image-23.png)
+---
+Testen:
+<br>
+
+![alt text](image-24.png)
