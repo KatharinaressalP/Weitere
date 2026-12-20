@@ -52,3 +52,15 @@ Zeigt Abteilungen mit den Standorten und den Ländern an.
 <br>
 
 ![alt text](image-9.png)
+### EmployeeDependents:  
+Zeigt Mitarbeiter zusammen mit ihren Abhängigen und deren Beziehungen
+<br>
+
+![alt text](image-10.png)
+### JobSalaryRange:  
+Zeigt das höchste und niedrigste Gehalt für jeden Jobtitel an.
+<br>
+
+![alt text](image-11.png)
+
+## Stored Procedures & Cursor
