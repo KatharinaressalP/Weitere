@@ -1,8 +1,37 @@
 # Views / Procedures / Cursor / Trigger
-## Ausgangslage
-![alt text](Bilder/1.png)
+- **Gruppe:** Plasser/Popa
+- **Klasse:** 4AHITS
 
-## Stored Procedures
+## Ausgangslage
+Folgende Datenbank ist in MySQL implementiert:
+
+![alt text](Bilder/1.png)
+<br>
+
+Beschreibung der verwendeten Datenbankobjekte
+---
+Mit Views, Procedures, Cursor und Trigger lässt sich die Logik direkt auf den Datenbankserver verlagern.
+* **Views:**
+    Sind virtuelle Tabellen, die auf dem Ergebnissatz einer SQL-Anweisung basieren und enthalten Zeilen und Spalten.
+* **Procedures:**
+    Sind vorkompilierte SQL-Codes, die gespeichert und wiederverwendet werden können.
+* **Cursor:**
+    Die Syntax ist wie in eingebettetem SQL. Sie sind meistens schreibgeschützt und nicht scroll- bzw. überspringbar.
+* **Trigger:**
+    Wird als Reaktion auf ein Ereignis definiert. Ein Trigger ist eine spezielle gespeicherte Prozedur, die automatisch ausgeführt wird.
+
+Quellen:
+
+* [MySQL Tutorial (w3schools)](https://www.w3schools.com/mysql/)
+* [MySQL Tutorial (TutorialsPoint)](https://www.tutorialspoint.com/mysql)
+* [MySQL Dokumentation](https://dev.mysql.com/)
+
+<details>
+<summary><h1>Views & Stored Procedures</h1></summary>
+
+<details>
+<summary><h2>Stored Procedures</h2></summary>
+
 ### GetEmployeesByDepartmentAndCountry:  
 Mitarbeiter nach Abteilung und Land filtern. 
 Parameter: department_name: IN, county_name: IN 
@@ -40,8 +69,12 @@ Parameter: region_name: IN, country_name: IN
 <br>
 
 ![alt text](Bilder/image-6.png)
----
-## Views
+
+</details>
+
+<details>
+<summary><h2>Views</h2></summary>
+
 ### EmployeeDetails:  
 Zeigt alle Mitarbeiter mit ihren Abteilungs- und Jobinformationen an. 
 <br>
@@ -72,8 +105,13 @@ Zeigt das höchste und niedrigste Gehalt für jeden Jobtitel an.
 
 ![alt text](Bilder/image-11.png)
 
----
-## Stored Procedures & Cursor
+</details>
+
+</details>
+
+<details>
+<summary><h1>Stored Procedures & Cursor</h1></summary>
+
 ### Erstellen Sie eine Stored Procedure mit einem inout-Parameter email_list, die mittels Cursor die Email-Adressen aller Employees mit ; getrennt in email_list speichert. 
 ![alt text](Bilder/image-12.png)
 ![alt text](Bilder/image-13.png)
@@ -83,7 +121,12 @@ Zeigt das höchste und niedrigste Gehalt für jeden Jobtitel an.
 ![alt text](Bilder/image-15.png)
 
 ---
-## Trigger
+
+</details>
+
+<details>
+<summary><h1>Trigger</h1></summary>
+
 ### 1. Salary_Update 
 a. Ergänzen Sie das ER-Modell um die Tabelle Salary_Update mit folgenden 
 Attributen: <br>
@@ -147,3 +190,14 @@ Testen:
 <br>
 
 ![alt text](Bilder/image-24.png)
+---
+
+</details>
+
+<details>
+<summary><h1>Erkenntnisse & Fazit</h1></summary>
+
+Mit Views und Prozedures kann man sich viel zeit bei Abfragen sparen. Cursor sind praktisch weil sie die Ergebnisse Zeile für Zeile durchgeben. Trigger speichern die Änderungen automatisch was wiederum Arbeit sparrt.
+Was mir aufgefallen ist, ist, dass man z.B. die Prozedures immer erst wieder löschen musste bevor man den Code erneut ausprobieren kann. Das ist etwas unpraktisch.
+
+</details>
